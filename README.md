@@ -1,0 +1,2 @@
+# HUTECH_ECOS136_PTQTCSDL_QuanLyBanHangCuaHangTienLoi
+This is output of KiemTraCuoiKy for HUTECH_ECOS136_PTQTCSDL
